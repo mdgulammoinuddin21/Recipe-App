@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_admin"
+    app:startDestination="@id/adminHomeFragment">
+
+    <fragment
+        android:id="@+id/adminHomeFragment"
+        android:name="com.example.easyfood.ui.fragments.HomeFragment"
+        android:label="Admin Home" />
+
+    <fragment
+        android:id="@+id/addRecipeFragment"
+        android:name="com.example.easyfood.ui.fragments.AddRecipeFragment"
+        android:label="Add Recipe" />
+
+    <fragment
+        android:id="@+id/adminRecipesFragment"
+        android:name="com.example.easyfood.ui.fragments.AdminRecipesFragment"
+        android:label="My Recipes">
+        <action
+            android:id="@+id/action_adminRecipes_to_edit"
+            app:destination="@id/editRecipeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editRecipeFragment"
+        android:name="com.example.easyfood.ui.fragments.EditRecipeFragment"
+        android:label="Edit Recipe" />
+
+</navigation>
+
+

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Easy food</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="login_error_empty">Please enter email and password</string>
+    <string name="login_error_invalid">Invalid credentials</string>
+    <string name="signup_error_empty">Please enter email, password and confirm password</string>
+    <string name="signup_error_password_mismatch">Passwords do not match</string>
+    <string name="signup_success">Account created. Please login.</string>
+    <string name="login_label">Login</string>
+    <string name="sign_up_label">Sign Up</string>
+    <string name="create_account_label">Create Account</string>
+    <string name="add_recipe_success">Recipe added</string>
+    <string name="add_recipe_error_empty">Please fill in name and category</string>
+    <string name="save_label">Save</string>
+    <string name="saved_label">Saved</string>
+</resources>
