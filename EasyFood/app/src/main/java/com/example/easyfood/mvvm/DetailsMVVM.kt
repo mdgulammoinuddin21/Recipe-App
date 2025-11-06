@@ -49,7 +49,8 @@ class DetailsMVVM(application: Application) : AndroidViewModel(application) {
     fun getMealById(id: String) {
         RetrofitInstance.foodApi.getMealById(id).enqueue(object : Callback<RandomMealResponse> {
             override fun onResponse(call: Call<RandomMealResponse>, response: Response<RandomMealResponse>) {
-                mutableMealDetail.value = response.body()!!.meals
+                val body = response.body()
+                mutableMealDetail.value = body?.meals ?: emptyList()
             }
 
             override fun onFailure(call: Call<RandomMealResponse>, t: Throwable) {
@@ -79,7 +80,8 @@ class DetailsMVVM(application: Application) : AndroidViewModel(application) {
     fun getMealByIdBottomSheet(id: String) {
         RetrofitInstance.foodApi.getMealById(id).enqueue(object : Callback<RandomMealResponse> {
             override fun onResponse(call: Call<RandomMealResponse>, response: Response<RandomMealResponse>) {
-                mutableMealBottomSheet.value = response.body()!!.meals
+                val body = response.body()
+                mutableMealBottomSheet.value = body?.meals ?: emptyList()
             }
 
             override fun onFailure(call: Call<RandomMealResponse>, t: Throwable) {

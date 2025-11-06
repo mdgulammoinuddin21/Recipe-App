@@ -19,7 +19,7 @@ class MainFragMVVM: ViewModel() {
     init {
         getRandomMeal()
         getAllCategories()
-        getMealsByCategory("chicken")
+        getMealsByCategory("Chicken")
     }
 
 

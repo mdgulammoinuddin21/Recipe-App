@@ -47,7 +47,9 @@ class MealDetailesActivity : AppCompatActivity() {
 
         detailsMVVM.observeMealDetail().observe(this, object : Observer<List<MealDetail>> {
             override fun onChanged(t: List<MealDetail>) {
-                setTextsInViews(t!![0])
+                if (t.isNotEmpty()) {
+                    setTextsInViews(t[0])
+                }
                 stopLoading()
             }
 
